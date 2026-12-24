@@ -1,0 +1,1053 @@
+{
+ "Ancient Siam": {
+  "titel": "Ancient Siam",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%93_%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3_Ancient_City%2CSamutprakan_%2894%29.jpg/960px-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%93_%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3_Ancient_City%2CSamutprakan_%2894%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "เมืองโบราณ_สมุทรปราการ_Ancient_City,Samutprakan_(94).jpg",
+  "c": [
+   [
+    13.539305,
+    100.62292083
+   ]
+  ],
+  "credit": {
+   "von": "กสิณธร ราชโอรส",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%93_%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3_Ancient_City,Samutprakan_(94).jpg"
+  }
+ },
+ "Angkor Wat": {
+  "titel": "Angkor Wat",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Angkor_Wat.jpg",
+  "c": [
+   [
+    13.4125,
+    103.86666667
+   ]
+  ],
+  "credit": {
+   "von": "Bjørn Christian Tørrissen",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg"
+  }
+ },
+ "Ao Nang": {
+  "titel": "Ao Nang",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ao_Nang_beach_panorama_1.jpg/960px-Ao_Nang_beach_panorama_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Ao_Nang_beach_panorama_1.jpg",
+  "c": [],
+  "credit": {
+   "von": "kallerna",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ao_Nang_beach_panorama_1.jpg"
+  }
+ },
+ "Asiatique": {
+  "titel": "Asiatique",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Asiatique_%28II%29.jpg/960px-Asiatique_%28II%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Asiatique_(II).jpg",
+  "c": [
+   [
+    13.706,
+    100.5047
+   ]
+  ],
+  "credit": {
+   "von": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,",
+   "liz": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Asiatique_(II).jpg"
+  }
+ },
+ "Ayutthaya Historical Park": {
+  "titel": "Ayutthaya Historical Park",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ayutthaya_World_Heritage_sign.jpg/960px-Ayutthaya_World_Heritage_sign.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Ayutthaya_World_Heritage_sign.jpg",
+  "c": [
+   [
+    14.35,
+    100.58333333
+   ]
+  ],
+  "credit": {
+   "von": "Christophe95",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ayutthaya_World_Heritage_sign.jpg"
+  }
+ },
+ "Bang Kachao": {
+  "titel": "Bang Kachao",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Bangkok%E2%80%99s_green_lung_%2840468870113%29_%28cropped%29.jpg/960px-Bangkok%E2%80%99s_green_lung_%2840468870113%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Bangkok’s_green_lung_(40468870113)_(cropped).jpg",
+  "c": [
+   [
+    13.6807,
+    100.5663
+   ]
+  ],
+  "credit": {
+   "von": "European Space Agency",
+   "liz": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bangkok%E2%80%99s_green_lung_(40468870113)_(cropped).jpg"
+  }
+ },
+ "Bangkok Art and Culture Centre": {
+  "titel": "Bangkok Art and Culture Centre",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/BKK_Art_and_Culture_Centre_%28II%29.jpg/960px-BKK_Art_and_Culture_Centre_%28II%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "BKK_Art_and_Culture_Centre_(II).jpg",
+  "c": [
+   [
+    13.74666667,
+    100.53
+   ]
+  ],
+  "credit": {
+   "von": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,",
+   "liz": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:BKK_Art_and_Culture_Centre_(II).jpg"
+  }
+ },
+ "Banteay Srei": {
+  "titel": "Banteay Srei",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Banteay_Srei_full2.jpg/960px-Banteay_Srei_full2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Banteay_Srei_full2.jpg",
+  "c": [
+   [
+    13.59888889,
+    103.96277778
+   ]
+  ],
+  "credit": {
+   "von": "Tsui",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Banteay_Srei_full2.jpg"
+  }
+ },
+ "Bayon": {
+  "titel": "Bayon",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bayon%2C_Angkor_Thom%2C_Camboya%2C_2013-08-17%2C_DD_37.JPG/960px-Bayon%2C_Angkor_Thom%2C_Camboya%2C_2013-08-17%2C_DD_37.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Bayon,_Angkor_Thom,_Camboya,_2013-08-17,_DD_37.JPG",
+  "c": [
+   [
+    13.44111111,
+    103.85861111
+   ]
+  ],
+  "credit": {
+   "von": "Diego Delso",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bayon,_Angkor_Thom,_Camboya,_2013-08-17,_DD_37.JPG"
+  }
+ },
+ "Benchakitti Park": {
+  "titel": "Benjakitti Park",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bangkok_Benjakiti_Park_2.jpg/960px-Bangkok_Benjakiti_Park_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Bangkok_Benjakiti_Park_2.jpg",
+  "c": [
+   [
+    13.7294,
+    100.5586
+   ]
+  ],
+  "credit": {
+   "von": "Mr.Peerapong Prasutr",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bangkok_Benjakiti_Park_2.jpg"
+  }
+ },
+ "Beng Mealea": {
+  "titel": "Beng Mealea",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bengmealea.jpg/960px-Bengmealea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Bengmealea.jpg",
+  "c": [
+   [
+    13.47638889,
+    104.23833333
+   ]
+  ],
+  "credit": {
+   "von": "The original uploader was Writer128 at English Wikipedia.",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bengmealea.jpg"
+  }
+ },
+ "Chao Phraya Express Boat": {
+  "titel": "Chao Phraya Express Boat",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lunch_at_Rongros%2C_Bangkok_%28Jan_2021%29_-_img_05.jpg/960px-Lunch_at_Rongros%2C_Bangkok_%28Jan_2021%29_-_img_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Lunch_at_Rongros,_Bangkok_(Jan_2021)_-_img_05.jpg",
+  "c": [],
+  "credit": {
+   "von": "Chainwit.",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lunch_at_Rongros,_Bangkok_(Jan_2021)_-_img_05.jpg"
+  }
+ },
+ "Chatuchak Weekend Market": {
+  "titel": "Chatuchak Weekend Market",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bangkok_-_Jatujak_Market_02.JPG/960px-Bangkok_-_Jatujak_Market_02.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Bangkok_-_Jatujak_Market_02.JPG",
+  "c": [
+   [
+    13.80083333,
+    100.55138889
+   ]
+  ],
+  "credit": {
+   "von": "Azreey",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bangkok_-_Jatujak_Market_02.JPG"
+  }
+ },
+ "Erawan Museum": {
+  "titel": "Erawan Museum",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Erawan_museum-001.jpg/960px-Erawan_museum-001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Erawan_museum-001.jpg",
+  "c": [
+   [
+    13.62833333,
+    100.58888889
+   ]
+  ],
+  "credit": {
+   "von": "Ddalbiez",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Erawan_museum-001.jpg"
+  }
+ },
+ "Erawan Shrine": {
+  "titel": "Erawan Shrine",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Erawan_statue_restored.jpg/960px-Erawan_statue_restored.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Erawan_statue_restored.jpg",
+  "c": [
+   [
+    13.74436111,
+    100.54044444
+   ]
+  ],
+  "credit": {
+   "von": "Lerdsuwa",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Erawan_statue_restored.jpg"
+  }
+ },
+ "Full Moon Party": {
+  "titel": "Full Moon Party",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Full_Moon_Party_Ko_Pha_Ngan.jpg/960px-Full_Moon_Party_Ko_Pha_Ngan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Full_Moon_Party_Ko_Pha_Ngan.jpg",
+  "c": [],
+  "credit": {
+   "von": "joestump https://www.flickr.com/photos/joestump/",
+   "liz": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Full_Moon_Party_Ko_Pha_Ngan.jpg"
+  }
+ },
+ "Giant Swing (Bangkok)": {
+  "titel": "Giant Swing (Bangkok)",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Grand Palace": {
+  "titel": "Grand Palace",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/0005574_-_Wat_Phra_Kaew_006.jpg/960px-0005574_-_Wat_Phra_Kaew_006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "0005574_-_Wat_Phra_Kaew_006.jpg",
+  "c": [
+   [
+    13.7501,
+    100.492
+   ]
+  ],
+  "credit": {
+   "von": "Preecha.MJ",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:0005574_-_Wat_Phra_Kaew_006.jpg"
+  }
+ },
+ "Iconsiam": {
+  "titel": "Iconsiam",
+  "fehlt": false,
+  "bild": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Magnolias_Waterfront_Residences_Iconsiam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "datei": "Magnolias_Waterfront_Residences_Iconsiam.jpg",
+  "c": [
+   [
+    13.72669444,
+    100.5105
+   ]
+  ],
+  "credit": {
+   "von": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Magnolias_Waterfront_Residences_Iconsiam.jpg"
+  }
+ },
+ "Impact, Muang Thong Thani": {
+  "titel": "Impact, Muang Thong Thani",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_%284%29.jpg/960px-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "เมืองทองธานี_(4).jpg",
+  "c": [
+   [
+    13.913,
+    100.5478
+   ]
+  ],
+  "credit": {
+   "von": "กสิณธร ราชโอรส",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_(4).jpg"
+  }
+ },
+ "Jim Thompson House": {
+  "titel": "Jim Thompson House",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg/960px-Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg",
+  "c": [
+   [
+    13.74916667,
+    100.52833333
+   ]
+  ],
+  "credit": {
+   "von": "Don Ramey Logan",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg"
+  }
+ },
+ "Khao Sok National Park": {
+  "titel": "Khao Sok National Park",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/1022_KhaoSokNationalPark_2.jpg/960px-1022_KhaoSokNationalPark_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "1022_KhaoSokNationalPark_2.jpg",
+  "c": [
+   [
+    8.93666667,
+    98.53027778
+   ]
+  ],
+  "credit": {
+   "von": "BerryJ",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:1022_KhaoSokNationalPark_2.jpg"
+  }
+ },
+ "Khaosan Road": {
+  "titel": "Khaosan Road",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2016_Bangkok%2C_Dystrykt_Phra_Nakhon%2C_Ulica_Khaosan_%2808%29.jpg/960px-2016_Bangkok%2C_Dystrykt_Phra_Nakhon%2C_Ulica_Khaosan_%2808%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "2016_Bangkok,_Dystrykt_Phra_Nakhon,_Ulica_Khaosan_(08).jpg",
+  "c": [
+   [
+    13.75888889,
+    100.49722222
+   ]
+  ],
+  "credit": {
+   "von": "Marcin Konsek",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2016_Bangkok,_Dystrykt_Phra_Nakhon,_Ulica_Khaosan_(08).jpg"
+  }
+ },
+ "Khlong Bangkok Yai": {
+  "titel": "Khlong Bangkok Yai",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%282023%29_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_%2829%29.jpg/960px-%282023%29_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_%2829%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "(2023)_คลองบางกอกใหญ่_กรุงเทพมหานคร_(29).jpg",
+  "c": [
+   [
+    13.77925,
+    100.46294444
+   ]
+  ],
+  "credit": {
+   "von": "กสิณธร ราชโอรส",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(29).jpg"
+  }
+ },
+ "Khlong Toei Market": {
+  "titel": "Khlong Toei Market",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Workers_cutting_meat_or_fish_in_Khlong_Toei_market%2C_Bangkok.jpg/960px-Workers_cutting_meat_or_fish_in_Khlong_Toei_market%2C_Bangkok.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Workers_cutting_meat_or_fish_in_Khlong_Toei_market,_Bangkok.jpg",
+  "c": [
+   [
+    13.71805556,
+    100.56055556
+   ]
+  ],
+  "credit": {
+   "von": "Alisdare Hickson",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Workers_cutting_meat_or_fish_in_Khlong_Toei_market,_Bangkok.jpg"
+  }
+ },
+ "King Power Mahanakhon": {
+  "titel": "King Power Mahanakhon",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/King_Power_Mahanakhon_Logo.jpg/960px-King_Power_Mahanakhon_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "King_Power_Mahanakhon_Logo.jpg",
+  "c": [
+   [
+    13.72361111,
+    100.52833333
+   ]
+  ],
+  "credit": {
+   "von": "KingPowerMahanakhon",
+   "liz": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:King_Power_Mahanakhon_Logo.jpg"
+  }
+ },
+ "Ko Hong (Krabi)": {
+  "titel": "Ko Hong (Krabi)",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Ko Kradan": {
+  "titel": "Ko Kradan",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/KoKradanisland.jpg/960px-KoKradanisland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "KoKradanisland.jpg",
+  "c": [
+   [
+    7.31,
+    99.25313889
+   ]
+  ],
+  "credit": {
+   "von": "Ravitpong",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:KoKradanisland.jpg"
+  }
+ },
+ "Ko Lanta Yai": {
+  "titel": "Ko Lanta Yai",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ko_Lanta_Beach.jpg/960px-Ko_Lanta_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Ko_Lanta_Beach.jpg",
+  "c": [
+   [
+    7.58333333,
+    99.05
+   ]
+  ],
+  "credit": {
+   "von": "Jens-Petter Salvesen",
+   "liz": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ko_Lanta_Beach.jpg"
+  }
+ },
+ "Ko Lipe": {
+  "titel": "Ko Lipe",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Koh_Lipe_island_coast.jpg/960px-Koh_Lipe_island_coast.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Koh_Lipe_island_coast.jpg",
+  "c": [
+   [
+    6.48938889,
+    99.30177778
+   ]
+  ],
+  "credit": {
+   "von": "VascoPlanet World Photography",
+   "liz": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Koh_Lipe_island_coast.jpg"
+  }
+ },
+ "Ko Ma": {
+  "titel": "Ko Ma",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Ko Muk": {
+  "titel": "Ko Muk",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Ko Nang Yuan": {
+  "titel": "Ko Tao",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ban_Mae_Haad_Ko_Tao.jpg/960px-Ban_Mae_Haad_Ko_Tao.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Ban_Mae_Haad_Ko_Tao.jpg",
+  "c": [
+   [
+    10.09,
+    99.83805556
+   ]
+  ],
+  "credit": {
+   "von": "kallerna",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ban_Mae_Haad_Ko_Tao.jpg"
+  }
+ },
+ "Ko Ngai": {
+  "titel": "Ko Ngai",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Koh_Ngai_07.jpg/960px-Koh_Ngai_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Koh_Ngai_07.jpg",
+  "c": [
+   [
+    7.414811,
+    99.204858
+   ]
+  ],
+  "credit": {
+   "von": "Khunkay",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Koh_Ngai_07.jpg"
+  }
+ },
+ "Ko Phi Phi Le": {
+  "titel": "Ko Phi Phi Le",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Maya_Bay%2C_Thailand_by_Mike_Clegg_Photography.jpg/960px-Maya_Bay%2C_Thailand_by_Mike_Clegg_Photography.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Maya_Bay,_Thailand_by_Mike_Clegg_Photography.jpg",
+  "c": [
+   [
+    7.67888889,
+    98.765
+   ]
+  ],
+  "credit": {
+   "von": "User:Mikecleggphoto from www.travelanddestinations.com",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Maya_Bay,_Thailand_by_Mike_Clegg_Photography.jpg"
+  }
+ },
+ "Ko Poda": {
+  "titel": "Ko Poda",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Poda_island_beach.jpg/960px-Poda_island_beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Poda_island_beach.jpg",
+  "c": [
+   [
+    7.97138889,
+    98.80861111
+   ]
+  ],
+  "credit": {
+   "von": "kallerna",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Poda_island_beach.jpg"
+  }
+ },
+ "Ko Rok": {
+  "titel": "Ko Rok",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Ko Tao": {
+  "titel": "Ko Tao",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ban_Mae_Haad_Ko_Tao.jpg/960px-Ban_Mae_Haad_Ko_Tao.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Ban_Mae_Haad_Ko_Tao.jpg",
+  "c": [
+   [
+    10.09,
+    99.83805556
+   ]
+  ],
+  "credit": {
+   "von": "kallerna",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ban_Mae_Haad_Ko_Tao.jpg"
+  }
+ },
+ "Ko Yao Noi": {
+  "titel": "Ko Yao Noi",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Lumphini Park": {
+  "titel": "Lumphini Park",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Aerial_view_of_Lumphini_Park.jpg/960px-Aerial_view_of_Lumphini_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Aerial_view_of_Lumphini_Park.jpg",
+  "c": [
+   [
+    13.73055556,
+    100.54166667
+   ]
+  ],
+  "credit": {
+   "von": "Terence Ong",
+   "liz": "CC BY 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lumphini_Park.jpg"
+  }
+ },
+ "Mu Ko Ang Thong National Park": {
+  "titel": "Mu Ko Ang Thong National Park",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mu_Ko_Ang_Thong%2C_Islands_in_the_sea_2%2C_Thailand.jpg/960px-Mu_Ko_Ang_Thong%2C_Islands_in_the_sea_2%2C_Thailand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Mu_Ko_Ang_Thong,_Islands_in_the_sea_2,_Thailand.jpg",
+  "c": [
+   [
+    9.62277778,
+    99.675
+   ]
+  ],
+  "credit": {
+   "von": "Vyacheslav Argenberg",
+   "liz": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mu_Ko_Ang_Thong,_Islands_in_the_sea_2,_Thailand.jpg"
+  }
+ },
+ "Mu Ko Lanta National Park": {
+  "titel": "Mu Ko Lanta National Park",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%89%E0%B8%B2.jpg/960px-%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%89%E0%B8%B2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "ถ้ำใต้ทะเลที่หมู่เกาะห้า.jpg",
+  "c": [
+   [
+    7.484,
+    99.099
+   ]
+  ],
+  "credit": {
+   "von": "Varakorn Kuldilok",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%89%E0%B8%B2.jpg"
+  }
+ },
+ "Pak Khlong Talat": {
+  "titel": "Pak Khlong Talat",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Flowermarket.jpg/960px-Flowermarket.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Flowermarket.jpg",
+  "c": [
+   [
+    13.742209,
+    100.496567
+   ]
+  ],
+  "credit": {
+   "von": "eric molina from San Francisco, United States",
+   "liz": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Flowermarket.jpg"
+  }
+ },
+ "Patong, Phuket": {
+  "titel": "Patong, Phuket",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Phang Nga Bay": {
+  "titel": "Phang Nga Bay",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Dramatic_karst_landscape_of_Phang_Nga_Bay%2C_Thailand.jpg/960px-Dramatic_karst_landscape_of_Phang_Nga_Bay%2C_Thailand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Dramatic_karst_landscape_of_Phang_Nga_Bay,_Thailand.jpg",
+  "c": [
+   [
+    8.28333333,
+    98.6
+   ]
+  ],
+  "credit": {
+   "von": "Vyacheslav Argenberg",
+   "liz": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Dramatic_karst_landscape_of_Phang_Nga_Bay,_Thailand.jpg"
+  }
+ },
+ "Phare Ponleu Selpak": {
+  "titel": "Phare Ponleu Selpak",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/BRINKHOFF_010497.jpg/960px-BRINKHOFF_010497.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "BRINKHOFF_010497.jpg",
+  "c": [],
+  "credit": {
+   "von": "Sven Brinkhoff",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:BRINKHOFF_010497.jpg"
+  }
+ },
+ "Phi Phi Islands": {
+  "titel": "Phi Phi Islands",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/KohPhiPhi.JPG/960px-KohPhiPhi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "KohPhiPhi.JPG",
+  "c": [
+   [
+    7.73333333,
+    98.76666667
+   ]
+  ],
+  "credit": {
+   "von": "Luxure",
+   "liz": "CC BY 3.0 au",
+   "url": "https://commons.wikimedia.org/wiki/File:KohPhiPhi.JPG"
+  }
+ },
+ "Phnom Bakheng": {
+  "titel": "Phnom Bakheng",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Phnom_Bakheng_temple_at_Angkor%2C_Cambodia.jpg/960px-Phnom_Bakheng_temple_at_Angkor%2C_Cambodia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Phnom_Bakheng_temple_at_Angkor,_Cambodia.jpg",
+  "c": [
+   [
+    13.42418,
+    103.85601
+   ]
+  ],
+  "credit": {
+   "von": "Satdeep Gill",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Phnom_Bakheng_temple_at_Angkor,_Cambodia.jpg"
+  }
+ },
+ "Phuket City": {
+  "titel": "Phuket (city)",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Phuket_City.jpg/960px-Phuket_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Phuket_City.jpg",
+  "c": [],
+  "credit": {
+   "von": "Myinternationalwikipedia",
+   "liz": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Phuket_City.jpg"
+  }
+ },
+ "Preah Khan": {
+  "titel": "Preah Khan",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Preah_Khan%2C_Angkor%2C_Camboya%2C_2013-08-17%2C_DD_26.JPG/960px-Preah_Khan%2C_Angkor%2C_Camboya%2C_2013-08-17%2C_DD_26.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Preah_Khan,_Angkor,_Camboya,_2013-08-17,_DD_26.JPG",
+  "c": [
+   [
+    13.4619594,
+    103.8715911
+   ]
+  ],
+  "credit": {
+   "von": "Diego Delso",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Preah_Khan,_Angkor,_Camboya,_2013-08-17,_DD_26.JPG"
+  }
+ },
+ "Railay Beach": {
+  "titel": "Railay Beach",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Railay_Beach_5.jpg/960px-Railay_Beach_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Railay_Beach_5.jpg",
+  "c": [
+   [
+    8.01055556,
+    98.83944444
+   ]
+  ],
+  "credit": {
+   "von": "kallerna",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Railay_Beach_5.jpg"
+  }
+ },
+ "Rajadamnern Stadium": {
+  "titel": "Rajadamnern Stadium",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/RajInfront.jpg/960px-RajInfront.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "RajInfront.jpg",
+  "c": [],
+  "credit": {
+   "von": "Mynameisfootlong",
+   "liz": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:RajInfront.jpg"
+  }
+ },
+ "Ratchaprapha Dam": {
+  "titel": "Rajjaprabha Dam",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Rachaprapha_Dam_-_panoramio.jpg/960px-Rachaprapha_Dam_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Rachaprapha_Dam_-_panoramio.jpg",
+  "c": [],
+  "credit": {
+   "von": "Rittigai",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rachaprapha_Dam_-_panoramio.jpg"
+  }
+ },
+ "Sail Rock, Thailand": {
+  "titel": "Sail Rock, Thailand",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Similan Islands": {
+  "titel": "Similan Islands",
+  "fehlt": false,
+  "bild": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Similan_islands.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "datei": "Similan_islands.png",
+  "c": [
+   [
+    8.6525,
+    97.64083333
+   ]
+  ],
+  "credit": {
+   "von": "Emha",
+   "liz": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Similan_islands.png"
+  }
+ },
+ "State Tower": {
+  "titel": "State Tower",
+  "fehlt": false,
+  "bild": "https://upload.wikimedia.org/wikipedia/commons/4/45/Chao_Praya_River_view_%28State_Tower%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "datei": "Chao_Praya_River_view_(State_Tower).jpg",
+  "c": [
+   [
+    13.72140278,
+    100.5168
+   ]
+  ],
+  "credit": {
+   "von": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,",
+   "liz": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Chao_Praya_River_view_(State_Tower).jpg"
+  }
+ },
+ "Ta Prohm": {
+  "titel": "Ta Prohm",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ta_Prohm_%28III%29.jpg/960px-Ta_Prohm_%28III%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Ta_Prohm_(III).jpg",
+  "c": [
+   [
+    13.435,
+    103.88916667
+   ]
+  ],
+  "credit": {
+   "von": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,",
+   "liz": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ta_Prohm_(III).jpg"
+  }
+ },
+ "Talat Noi": {
+  "titel": "Talat Noi",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Rong_Kuak_Shrine_Talat_Noi_%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B7%E0%B8%AD%E0%B8%81_%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2_2021_June.jpg/960px-Rong_Kuak_Shrine_Talat_Noi_%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B7%E0%B8%AD%E0%B8%81_%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2_2021_June.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Rong_Kuak_Shrine_Talat_Noi_ศาลเจ้าโรงเกือก_ตลาดน้อย_2021_June.jpg",
+  "c": [
+   [
+    13.73333333,
+    100.51388889
+   ]
+  ],
+  "credit": {
+   "von": "Chainwit.",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rong_Kuak_Shrine_Talat_Noi_%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B7%E0%B8%AD%E0%B8%81_%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2_2021_June.jpg"
+  }
+ },
+ "Talat Rot Fai": {
+  "titel": "Talat Rotfai",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Train_Night_Market_Ratchada_%2834079339800%29.jpg/960px-Train_Night_Market_Ratchada_%2834079339800%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Train_Night_Market_Ratchada_(34079339800).jpg",
+  "c": [],
+  "credit": {
+   "von": "aotaro from Yokohama, Japan",
+   "liz": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Train_Night_Market_Ratchada_(34079339800).jpg"
+  }
+ },
+ "Tarutao National Park": {
+  "titel": "Tarutao National Park",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Koh_Tarutao%2C_Thailand%2C_Rocky_beach.jpg/960px-Koh_Tarutao%2C_Thailand%2C_Rocky_beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Koh_Tarutao,_Thailand,_Rocky_beach.jpg",
+  "c": [
+   [
+    6.59527778,
+    99.64472222
+   ]
+  ],
+  "credit": {
+   "von": "Vyacheslav Argenberg",
+   "liz": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Koh_Tarutao,_Thailand,_Rocky_beach.jpg"
+  }
+ },
+ "The Big Buddha (Phuket)": {
+  "titel": "The Big Buddha (Phuket)",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Thung Teao Forest Natural Park": {
+  "titel": "Thung Teao Forest Natural Park",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Tonlé Sap": {
+  "titel": "Tonle Sap",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Cambodia%2C_Tonle_Sap_IMG_3285.JPG/960px-Cambodia%2C_Tonle_Sap_IMG_3285.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "Cambodia,_Tonle_Sap_IMG_3285.JPG",
+  "c": [
+   [
+    12.88333333,
+    104.06666667
+   ]
+  ],
+  "credit": {
+   "von": "Deror_avi",
+   "liz": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Cambodia,_Tonle_Sap_IMG_3285.JPG"
+  }
+ },
+ "Wat Arun": {
+  "titel": "Wat Arun",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "เจดีย์ประธานทรงปรางค์วัดอรุณ2.jpg",
+  "c": [
+   [
+    13.74361111,
+    100.48888889
+   ]
+  ],
+  "credit": {
+   "von": "Mastertongapollo",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg"
+  }
+ },
+ "Wat Paknam Bhasicharoen": {
+  "titel": "Wat Paknam Bhasicharoen",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%282023%29_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_%282%29.jpg/960px-%282023%29_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "(2023)_คลองด่าน_กรุงเทพมหานคร_(2).jpg",
+  "c": [
+   [
+    13.7217,
+    100.4703
+   ]
+  ],
+  "credit": {
+   "von": "กสิณธร ราชโอรส",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg"
+  }
+ },
+ "Wat Pho": {
+  "titel": "Wat Pho",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg/960px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "พระพุทธไสยาสวัดพระเชตุพน.jpg",
+  "c": [
+   [
+    13.74638889,
+    100.49361111
+   ]
+  ],
+  "credit": {
+   "von": "Mastertongapollo",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg"
+  }
+ },
+ "Wat Saket": {
+  "titel": "Wat Saket",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A8-2.jpg/960px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A8-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "วัดสระเกศ-2.jpg",
+  "c": [
+   [
+    13.75388889,
+    100.50833333
+   ]
+  ],
+  "credit": {
+   "von": "BerryJ",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A8-2.jpg"
+  }
+ },
+ "Wat Tham Suea (Krabi)": {
+  "titel": "Wat Tham Suea (Krabi)",
+  "fehlt": true,
+  "bild": null,
+  "datei": null,
+  "c": [],
+  "credit": null
+ },
+ "Wat Traimit": {
+  "titel": "Wat Traimit",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/0005387_-_Wat_Traimitr_Withayaram_003.jpg/960px-0005387_-_Wat_Traimitr_Withayaram_003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "0005387_-_Wat_Traimitr_Withayaram_003.jpg",
+  "c": [
+   [
+    13.73805556,
+    100.51361111
+   ]
+  ],
+  "credit": {
+   "von": "Preecha.MJ",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:0005387_-_Wat_Traimitr_Withayaram_003.jpg"
+  }
+ },
+ "Yaowarat Road": {
+  "titel": "Yaowarat Road",
+  "fehlt": false,
+  "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%282022%29_%E0%B8%95%E0%B8%B6%E0%B8%81%E0%B9%81%E0%B8%96%E0%B8%A7%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%8A_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_%284%29.jpg/960px-%282022%29_%E0%B8%95%E0%B8%B6%E0%B8%81%E0%B9%81%E0%B8%96%E0%B8%A7%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%8A_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "datei": "(2022)_ตึกแถวริมถนนเยาวราช_เขตสัมพันธวงศ์_กรุงเทพมหานคร_(4).jpg",
+  "c": [
+   [
+    13.741136,
+    100.508305
+   ]
+  ],
+  "credit": {
+   "von": "กสิณธร ราชโอรส",
+   "liz": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:(2022)_%E0%B8%95%E0%B8%B6%E0%B8%81%E0%B9%81%E0%B8%96%E0%B8%A7%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%8A_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(4).jpg"
+  }
+ }
+}
