@@ -39,7 +39,7 @@ const statusText=()=>({lokal:'Speichert nur auf diesem Gerät',verbinden:'Verbin
 function vOrte(){
   const karteOrt=o=>{const n=alle().filter(i=>i.ort===o.id).length,w=S.hol('ort:'+o.id),b=D.items.find(i=>i.id===o.titelbild)||D.items.find(i=>i.ort===o.id&&i.bild);
     return`<button class="ort ${b?.bild?'foto':''} ${w==='aus'?'weg':''}" data-o="${o.id}">${b?.bild?`<img src="${esc(klein(b.bild))}" alt="" loading="lazy">`:''}<span><b>${esc(o.name)}</b><small>${esc(ORTWAHL[w]||o.datum||(n?n+' Ideen':o.nacht||''))}</small></span></button>`};
-  return`<div class="kopf"><h1>Unsere Reise</h1><button class="link" data-a="profil">${esc(S.ich||'Wer bist du?')}</button></div><p class="stand">${statusText()}</p>`+D.abschnitte.map(a=>`<section><h2>${esc(a.name)}</h2><p class="soft">${esc(a.text)}</p><div class="orte">${D.orte.filter(o=>o.abschnitt===a.id).map(karteOrt).join('')}</div></section>`).join('');
+  return`<div class="kopf"><h1>Next Stop</h1><button class="link" data-a="profil">${esc(S.ich||'Wer bist du?')}</button></div><p class="stand">${statusText()}</p>`+D.abschnitte.map(a=>`<section><h2>${esc(a.name)}</h2><p class="soft">${esc(a.text)}</p><div class="orte">${D.orte.filter(o=>o.abschnitt===a.id).map(karteOrt).join('')}</div></section>`).join('');
 }
 function vOrt(){
   const o=ORT[ort],da=new Set(alle().filter(i=>i.ort===ort).map(i=>i.kat)),l=gefiltert(),w=S.hol('ort:'+ort);

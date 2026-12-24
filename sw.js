@@ -1,4 +1,4 @@
-const V='reise-3',SHELL=['./','index.html','app.css','app.js','speicher.js','config.js','daten.json','manifest.webmanifest','icon-180.png','leaflet/leaflet.js','leaflet/leaflet.css'];
+const V='reise-4',SHELL=['./','index.html','app.css','app.js','speicher.js','config.js','daten.json','manifest.webmanifest','icon-180.png','leaflet/leaflet.js','leaflet/leaflet.css'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V&&x!=='bilder2').map(x=>caches.delete(x)))).then(()=>clients.claim())));
 self.addEventListener('fetch',e=>{
